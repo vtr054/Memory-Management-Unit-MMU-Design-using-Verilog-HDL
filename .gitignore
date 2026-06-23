@@ -1,0 +1,24 @@
+# Xilinx Vivado temporary and log files
+.Xil/
+*.jou
+*.log
+*.pb
+*.wdb
+xsim.dir/
+webtalk*
+
+# ModelSim / QuestaSim directories
+work/
+*.mpf
+*.cr.mti
+*.wlf
+msim_transcript
+
+# Icarus Verilog and GTKWave files
+*.vvp
+*.vcd
+a.out
+
+# General OS files
+.DS_Store
+Thumbs.db
